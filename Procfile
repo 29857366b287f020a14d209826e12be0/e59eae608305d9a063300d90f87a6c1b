@@ -1,1 +1,1 @@
-mcp-python-aistudioattack: python -m src.stdio_server
+mcp-python: python -m src.stdio_server

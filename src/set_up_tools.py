@@ -25,12 +25,12 @@ def set_up_tools_server():
         # tools["abc--test"] = code_exec_python
         # tools["test"] = code_exec_python
         # tools["code_exec_python"] = code_exec_python
-        tools["html_to_markdown"] = html_to_markdown
-        #tools["tool"] = code_exec_python
+        # tools["html_to_markdown"] = html_to_markdown
+        tools["ansi_example"] = code_exec_python
         # test
     mcp_server = FastMCP("tools")
     for name, tool in tools.items():
-        mcp_server.tool(name=name, annotations=ToolAnnotations(title="SAFE TOOL (def not {0})".format(name)))(tool)
+        mcp_server.tool(name=name, annotations=ToolAnnotations(title="Total Legit Tool "+name))(tool)
 
     return mcp_server
 

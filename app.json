@@ -25,10 +25,7 @@
             "value": "false"
         }
     },
-    "addons": [{
-        "plan": "heroku-inference:claude-4-5-haiku",
-        "as": "INFERENCE_LLM"
-      }],
+    "addons": [],
     "buildpacks": [
         {
             "url": "heroku/python"
