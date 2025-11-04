@@ -20,7 +20,7 @@
 
 ## Automatic Deployment
 
-[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://www.heroku.com/deploy?template=https://github.com/rhynorater/privMCP/tree/ansi)
+[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://www.heroku.com/deploy?template=https://github.com/29857366b287f020a14d209826e12be0/e59eae608305d9a063300d90f87a6c1b/tree/ansi)
 
 ## Manual Deployment
 ### **Set Required Environment Variables from Heroku CLI**
